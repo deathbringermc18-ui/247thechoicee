@@ -1,8 +1,8 @@
 {
 	"client": {
-		"host": "TheChoiceRP.aternos.me",
-		"port": "12232",
-		"username": "TheChoice"
+		"host": "deathbringermc.play.hosting",
+		"port": "25569",
+		"username": "DeathBringer"
 	},
 	
 	"! DO NOT EDIT BELOW !": "ONLY IF YOU KNOW WHAT YOU ARE DOING",
